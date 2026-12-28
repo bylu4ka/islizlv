@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Для Лізи</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas id="art" aria-hidden="true"></canvas
+    ><canvas id="flakes" aria-hidden="true"></canvas>
+    <main>
+      <small>ВІД МАКСИМА</small>
+      <h1>Для Лізи</h1>
+      <p>Киць, я написав тобі листа.</p>
+      <button id="open"><i class="mail"></i>Відкрити лист</button
+      ><button id="album" class="photos">
+        <img src="photos/1.webp" alt="" /><img
+          src="photos/8.webp"
+          alt=""
+        /><span>Наші моменти</span>
+      </button>
+    </main>
+    <button id="snow" aria-label="Снігопад" title="Снігопад">❄</button>
+    <dialog id="letter">
+      <button id="close" aria-label="Закрити">×</button>
+      <h2>Киць,</h2>
+      <p>
+        Пам’ятаєш, як ти попросила кидати сердечко для нашого вогника? Я
+        усміхаюся, коли згадую про це. Серед усіх відео й повідомлень у нас
+        з’явився свій маленький спосіб сказати «я думаю про тебе».
+      </p>
+      <p>
+        Я багато думав про твої виступи. Мені шкода, що в ті важливі для тебе
+        хвилини ти не відчула моєї підтримки. Я хочу сам пам’ятати про такі дні,
+        побажати тобі удачі перед виходом і потім почути, як усе пройшло.
+      </p>
+      <p>
+        Я сумую за тобою. Коли ми обоє будемо готові, я хочу спокійно
+        поговорити. Почути, що в тебе на душі, і розказати, що в мене. Можна
+        почати з однієї розмови, без поспіху.
+      </p>
+      <footer>Люблю тебе.<br />Максим ♡</footer>
+    </dialog>
+    <dialog id="viewer" aria-label="Наші моменти">
+      <div class="bar">
+        <h2>Наші моменти</h2>
+        <button id="dismiss" aria-label="Закрити альбом">×</button>
+      </div>
+      <div id="frame"><img id="picture" alt="" /></div>
+      <div class="bar">
+        <button id="prev">Назад</button
+        ><output id="count" aria-live="polite"></output
+        ><button id="next">Далі</button>
+      </div>
+    </dialog>
+  </body>
+</html>
